@@ -1,0 +1,15 @@
+# Core Machine Learning & Deep Learning
+torch
+torchvision
+ultralytics
+
+# Computer Vision & Image Processing
+opencv-python
+
+
+# Data Science & Notebook Utilities
+numpy
+matplotlib
+seaborn
+ipykernel
+
